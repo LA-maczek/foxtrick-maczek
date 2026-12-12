@@ -1,9 +1,10 @@
-#aspnetForm[action*="Read.aspx"] .cfHeader a.flag.inner img
+#aspnetForm:is([action*="Read.aspx"], [action*="Write.aspx"]) .cfHeader a.flag.inner img
 { border: 0px solid #DDDDDD; }
 
-#aspnetForm[action*="Read.aspx"] .cfHeader, .cfHeader img,
-#aspnetForm[action*="Read.aspx"] .cfHeader a,
-#aspnetForm[action*="Read.aspx"] .cfHeader .float_right
+#aspnetForm:is([action*="Read.aspx"], [action*="Write.aspx"]) .cfHeader,
+#aspnetForm:is([action*="Read.aspx"], [action*="Write.aspx"]) .cfHeader img,
+#aspnetForm:is([action*="Read.aspx"], [action*="Write.aspx"]) .cfHeader a,
+#aspnetForm:is([action*="Read.aspx"], [action*="Write.aspx"]) .cfHeader .float_right
 {
     padding-left:0px;
     padding-right:0px;
@@ -11,8 +12,8 @@
     line-height: 16px;
 }
 
-#aspnetForm[action*="Read.aspx"] div.cfHeader.singleLine
+#aspnetForm:is([action*="Read.aspx"], [action*="Write.aspx"]) div.cfHeader.singleLine
 {height:15px; height:1lh;}
 
-#aspnetForm[action*="Read.aspx"] div.cfHeader.doubleLine
+#aspnetForm:is([action*="Read.aspx"], [action*="Write.aspx"]) div.cfHeader.doubleLine
 {height:30px; height:2lh;}
