@@ -418,7 +418,7 @@ Foxtrick.modules.TransferSearchFilters = {
 			var renamer = doc.createElement('div');
 			renamer.className = 'ft-filter-rename';
 			renamer.textContent = '\u270E';
-			renamer.title = NAME_PROMPT;
+			renamer.title = Foxtrick.L10n.getString('Filters.editName');
 			Foxtrick.onClick(renamer, renameFilter);
 			tdRename.appendChild(renamer);
 
